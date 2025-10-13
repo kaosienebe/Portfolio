@@ -8,6 +8,10 @@ td p {
   color: #444 !important;
 }
 
+nav {
+  z-index: 1000000000000000000000000000000000000000000000000000000000000000000000000000;
+}
+
 header {
   position: fixed;
   z-index: 1000;
@@ -590,7 +594,7 @@ nav ul {
 a {
   pointer-events: auto;
   position: relative;
-  z-index: 9999;
+  z-index: 99;
 }
 
 .hero-socials {
