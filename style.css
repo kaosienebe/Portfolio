@@ -837,14 +837,6 @@ figure {
   height: 10rem;
 }
 
-.WSMC .ach-img {
-  position: relative;
-  top: 2.5rem;
-  left: 13rem;
-  width: auto;
-  height: 10rem;
-}
-
 .cf {
   border: 5px solid white;
   transition: 0.5s;
