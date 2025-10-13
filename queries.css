@@ -125,13 +125,7 @@
 
 @media (max-width: 646px) {
   .hero-socials {
-    right: 50%;
-    top: 0rem;
-    transform: translateX(102px);
-    flex-direction: row;
-    margin-top: 5.2rem;
-    border-top-left-radius: 0;
-    border-bottom-right-radius: 1.5rem;
+    display: none;
   }
 }
 
